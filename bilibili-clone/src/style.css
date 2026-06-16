@@ -1,0 +1,85 @@
+:root {
+  --font-heading: 'Avenir Next', 'Segoe UI Variable Display', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  --font-body: 'Avenir Next', 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
+
+  --bg-page: #f3f6fb;
+  --surface-1: #ffffff;
+  --surface-2: #f7f9fe;
+  --surface-3: #edf2fb;
+
+  --accent: #ff5f95;
+  --accent-strong: #3f7cff;
+
+  --text-primary: #111827;
+  --text-secondary: #344054;
+  --text-muted: #667085;
+
+  --line-soft: rgba(15, 23, 42, 0.1);
+  --line-strong: rgba(15, 23, 42, 0.2);
+
+  --shadow-sm: 0 6px 22px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 12px 28px rgba(23, 33, 68, 0.12);
+  --shadow-lg: 0 20px 42px rgba(15, 23, 42, 0.12);
+  --shadow-xl: 0 24px 50px rgba(15, 23, 42, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at top right, rgba(63, 124, 255, 0.12), transparent 36%),
+    radial-gradient(circle at 20% 30%, rgba(255, 95, 149, 0.1), transparent 34%),
+    var(--bg-page);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent-strong) 35%, transparent);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
